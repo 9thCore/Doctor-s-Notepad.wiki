@@ -1,7 +1,7 @@
 The functions on this page are available by loading the row.lua extension, loaded by default.
 
 ## level:getrow(index)
-Returns the row at index `index` in the form of an object with functions to modify values of it. [???]
+Returns the row at index `index` in the form of an object with functions to modify values of it.
 
 Example:
 ```lua
