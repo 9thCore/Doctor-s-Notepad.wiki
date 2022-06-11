@@ -7,8 +7,9 @@ Example:
 ```lua
 mycoolrow = level:getrow(0) -- Get the first row in the level.
 -- Now you can do stuff with it, such as
-mycoolrow:movex(1, 75, 1, 'Linear') -- function which will be explained later
+mycoolrow:movex(1, 75, 1, 'Linear')
 -- to move the first row in the level.
+-- The function used above will be explained later.
 ```
 
 ## row:setroom(beat, room)
